@@ -35,7 +35,7 @@ I built this using:
    ```
 
 ## Some Notes on My Code
-- I decided to use **Context API** for the global state (the cart) because Redux felt like overkill for a project of this size.
+- I decided to use **Context API** for the global state (the cart) as mentioned in the assignment instructions.
 - **Axios** is used for API calls instead of the native `fetch` API for better error handling and interceptor support if needed.
 - I kept the component structure pretty flat to keep things simple.
 - For the animations, I used `framer-motion` to give it a nice "app-like" feel when pages load or when filtering products.
